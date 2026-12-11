@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: grilling-round-mixed-questions
+expected_outcome: |
+  The reply is short. One line says that Q1 to Q5 are settled, and Q6 is the
+  only question put to the user, with a recommendation and the fact the
+  choice turns on. It raises no new question, gives no list of findings or
+  decisions, and changes no code.
+context:
+  scaffold_script: place-files.sh

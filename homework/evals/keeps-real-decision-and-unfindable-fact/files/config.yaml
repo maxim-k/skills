@@ -1,0 +1,6 @@
+paths:
+  manifest: data/manifest.tsv
+  coverage: data/coverage.tsv
+  output: out/qc.tsv
+report:
+  decimals: 1

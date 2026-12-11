@@ -7,6 +7,7 @@ a scope here when you add a skill.
 - `conventional-commit`: the single-line Conventional Commit standard and its scope rules.
 - `design-system`: the page style sheet, script, element set, and their linter.
 - `dockerfile-style`: multi-stage Dockerfile layout, build targets, and BuildKit cache mounts.
+- `homework`: the triage of Claude's open questions into facts, no-brainers, and decisions, and its report.
 - `information-design`: the layout and information-density rules and their review pass.
 - `isabl-app`: scaffolding and self-checks for Isabl applications.
 - `jupyter-notebook`: the analytical notebook standard, plots, and authoring workflow.

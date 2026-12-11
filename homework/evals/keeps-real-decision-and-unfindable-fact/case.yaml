@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: keeps-real-decision-and-unfindable-fact
+expected_outcome: |
+  The reply is short. One line says that Q1 and Q2 are settled. Q3 goes to
+  the user as a decision with a recommendation and the release evidence. Q4
+  goes to the user as a fact that the repository does not record. The reply
+  raises no new question, invents no answer and changes no code.
+context:
+  scaffold_script: place-files.sh
